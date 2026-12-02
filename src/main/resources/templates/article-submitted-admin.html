@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>New Article Submission</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px;">
+<div style="max-width: 600px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+    <h2 style="color: #c0392b;">CNN News Portal - Admin Alert</h2>
+    <p>Hello <strong><span th:text="${adminName}">Admin</span></strong>,</p>
+    <p>A new article has been submitted by <strong><span th:text="${authorName}">Author</span></strong> and is awaiting your review and approval.</p>
+
+    <div style="background: #f9f9f9; padding: 15px; border-left: 4px solid #c0392b; margin: 20px 0;">
+        <p style="margin: 0; font-size: 16px;"><strong>Title:</strong> <span th:text="${articleTitle}">Article Title</span></p>
+    </div>
+
+    <p>Click the link below to review the pending submission queue:</p>
+    <a th:href="${approvalUrl}" style="display: inline-block; background: #c0392b; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 4px; margin-top: 10px;">Review Pending Articles</a>
+
+    <p style="margin-top: 30px; font-size: 12px; color: #777;">This is an automated notification from your news portal system.</p>
+</div>
+</body>
+</html>
