@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cnn-backend
+    restart: unless-stopped
+    ports:
+      - "8088:8088"
+    env_file:
+      - .env

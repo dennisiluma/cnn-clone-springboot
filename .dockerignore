@@ -1,0 +1,29 @@
+# Build outputs (the multi-stage Dockerfile builds the JAR inside the container)
+target/
+*.jar
+*.war
+
+# Environment files & local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Git & version control
+.git/
+.gitignore
+.gitattributes
+
+# IDEs & editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs & temporary files
+logs/
+*.log
+tmp/
